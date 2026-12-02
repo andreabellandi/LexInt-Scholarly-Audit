@@ -7,7 +7,7 @@ Recorded run: `dsh2027-20261202T084017Z-17041` (2 December 2026, 08:42:11 UTC). 
 - GraphDB 10.8.14, RDF4J 3.7.6, Java 17.0.20.1, Maven 3.9.16, Tomcat 9.0.121; identity assurance DECLARED.
 - Original archive filename: `dsh2027-lexint-evaluation-dsh2027-20261202T084017Z-17041.zip`; size 519,368 bytes.
 - SHA-256: `da46edbe4aa56da364cff3d24a39789855ca8925c5fac551e1b0971ade1d5a4e`.
-- Archive inspection: ZIP CRC checks passed; all 196 entries in SHA256SUMS matched; graph data independently parsed and compared with the three expected Turtle fixtures. The binary archive still needs to be deposited alongside the original run.
+- Archive inspection: ZIP CRC checks passed; all 196 entries in SHA256SUMS matched; graph data independently parsed and compared with the three expected Turtle fixtures. [Download the complete original ZIP](./dsh2027-lexint-evaluation-dsh2027-20261202T084017Z-17041.zip).
 
 ## Observed results
 

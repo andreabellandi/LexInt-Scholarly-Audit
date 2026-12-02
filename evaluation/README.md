@@ -29,3 +29,7 @@ The [scholarly demonstrator](../index.html) is designed for nontechnical readers
 ## Archive preservation
 
 Keep this recorded archive unchanged. A subsequent experimental run must have a distinct run identifier, archive and checksum. The older baseline is not interchangeable with the corrected run: its T09 evidence was limited to the MemoryStore layer and its competency-question comparator was permissive. The corrected run includes GraphDB rollback evidence and exact typed, multiplicity-preserving RDF answer comparison. See the [versioned evaluation instructions](https://github.com/andreabellandi/LexO-server/tree/77d2c3e93b96a4ac0a4f2e6f98f9c40e781079ad/evaluation/dsh2027) and the [baseline record](https://github.com/andreabellandi/LexO-server/blob/77d2c3e93b96a4ac0a4f2e6f98f9c40e781079ad/evaluation/dsh2027/baseline-reference.json).
+
+## Extended evaluation (2 December 2026)
+
+The extended run repeats all twelve original tests and adds T13 (longitudinal semantic revision), with 13/13 operational tests, 7/7 exact competency questions and 3/3 comparison counterexamples detected. See the [run report and full archive](./runs/dsh2027-20261202T084017Z-17041/README.md) or [download the original ZIP](./runs/dsh2027-20261202T084017Z-17041/dsh2027-lexint-evaluation-dsh2027-20261202T084017Z-17041.zip). The original November run remains unchanged.
