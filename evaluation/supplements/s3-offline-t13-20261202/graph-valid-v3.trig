@@ -1,0 +1,542 @@
+
+<https://lexo.ilc.cnr.it/graphs/lexical/lexica/it> {
+  <https://example.org/dsh2027/razza> a <http://www.w3.org/ns/lemon/ontolex#LexicalEntry>;
+    <http://www.w3.org/2000/01/rdf-schema#label> "razza"@it;
+    <http://www.w3.org/ns/lemon/ontolex#sense> <https://example.org/dsh2027/senseCandidateB>,
+      <https://example.org/dsh2027/senseCandidateC>;
+    <http://purl.org/dc/terms/language> "it";
+    <http://lari-datasets.ilc.cnr.it/lemonEty#etymology> <https://example.org/dsh2027/etyHaraz> .
+  
+  <https://example.org/dsh2027/unrelatedEntry> a <http://www.w3.org/ns/lemon/ontolex#LexicalEntry>;
+    <http://www.w3.org/2000/01/rdf-schema#label> "controllo invariato"@it .
+  
+  <https://example.org/dsh2027/senseCandidateB> a <http://www.w3.org/ns/lemon/ontolex#LexicalSense>;
+    <http://www.w3.org/ns/lemon/ontolex#reference> <https://example.org/dsh2027/conceptCandidateB> .
+  
+  <https://example.org/dsh2027/senseCandidateC> a <http://www.w3.org/ns/lemon/ontolex#LexicalSense>;
+    <http://www.w3.org/ns/lemon/ontolex#reference> <https://example.org/dsh2027/conceptCandidateC> .
+}
+
+<https://lexo.ilc.cnr.it/graphs/lexical/lexint/audit> {
+  <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf>
+    a <http://www.w3.org/ns/prov#Agent>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:06.500415299Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:06.500415299Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/version/97e3cf6e-3cc7-425d-981f-0155bd638794> a
+      <http://www.w3.org/ns/prov#Entity>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:07.380681383Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:06.509092008Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#language> "it";
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#versionCode> "v000001";
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#versionState> "PUBLISHED";
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#snapshotGraph> <https://lexo.ilc.cnr.it/graphs/lexical/lexint/snapshots/it/v000001>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#snapshotTripleCount> "6"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#etag> "\"86864b75-458c-47fa-9cbe-f9763a89d610\"";
+    <http://www.w3.org/ns/prov#wasAttributedTo> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/version/6d9575fe-dd63-40bf-94c8-10260bb142d6> a
+      <http://www.w3.org/ns/prov#Entity>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:08.220004384Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:06.591907466Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#wasGeneratedBy> <https://lexo.ilc.cnr.it/id/lexint/publication/8f6d5866-ce4f-4a86-94f3-db5a020f1804>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#language> "it";
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#versionCode> "v000002";
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#versionState> "PUBLISHED";
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#snapshotGraph> <https://lexo.ilc.cnr.it/graphs/lexical/lexint/snapshots/it/v000002>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#snapshotTripleCount> "6"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#etag> "\"b38eced5-d8fa-45b8-9f97-44b29994933e\"";
+    <http://www.w3.org/ns/prov#wasAttributedTo> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf>;
+    <http://www.w3.org/ns/prov#wasRevisionOf> <https://lexo.ilc.cnr.it/id/lexint/version/97e3cf6e-3cc7-425d-981f-0155bd638794> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/publication/8f6d5866-ce4f-4a86-94f3-db5a020f1804>
+    a <https://ilc.cnr.it/klab/ontology/lexint/publication#Publication>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:07.373397300Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:07.373397300Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#used> <https://lexo.ilc.cnr.it/id/lexint/version/97e3cf6e-3cc7-425d-981f-0155bd638794>;
+    <http://www.w3.org/ns/prov#wasAssociatedWith> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#hasOperation> <https://lexo.ilc.cnr.it/id/lexint/operation/f2f74519-b766-4322-91ed-78e2e08fefd9>,
+      <https://lexo.ilc.cnr.it/id/lexint/operation/dbb5b455-ac1c-48b7-b694-8dc24cfdbabc>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#sourceVersion> <https://lexo.ilc.cnr.it/id/lexint/version/97e3cf6e-3cc7-425d-981f-0155bd638794>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#targetVersion> <https://lexo.ilc.cnr.it/id/lexint/version/6d9575fe-dd63-40bf-94c8-10260bb142d6>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#username> "dsh-test-editor";
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#language> "it";
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#etag> "\"86864b75-458c-47fa-9cbe-f9763a89d610\"";
+    <http://www.w3.org/ns/prov#startedAtTime> "2026-12-02T08:42:07.373397300Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#endedAtTime> "2026-12-02T08:42:07.373397300Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#idempotencyHash> "fa846a2b294bcf91020891e90024027d69f1f93c5feeea03224d502e7be2114c";
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#payloadHash> "744d655ccf44487ee02362313ff17e1f038b97f238a6a41e4bc08dba8acf81a0";
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#identityAssurance> "DECLARED" .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/operation/f2f74519-b766-4322-91ed-78e2e08fefd9>
+    a <https://ilc.cnr.it/klab/ontology/lexint/publication#Operation>, <https://ilc.cnr.it/klab/ontology/lexint/publication#Deletion>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:07.375807675Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:07.375807675Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#targetAssertion> <https://lexo.ilc.cnr.it/id/lexint/target/daec4642-81ed-42ca-8393-45fba0ec60ba>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#authorizedBy> <https://lexo.ilc.cnr.it/id/lexint/decision/5a19c413-973c-4e76-82e2-9f399028066e>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#operationIndex> "0"^^<http://www.w3.org/2001/XMLSchema#int> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/operation/dbb5b455-ac1c-48b7-b694-8dc24cfdbabc>
+    a <https://ilc.cnr.it/klab/ontology/lexint/publication#Operation>, <https://ilc.cnr.it/klab/ontology/lexint/publication#Insertion>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:07.377633092Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:07.377633092Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#targetAssertion> <https://lexo.ilc.cnr.it/id/lexint/target/1dea0f0a-67a4-4eec-9c60-192cf219c005>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#authorizedBy> <https://lexo.ilc.cnr.it/id/lexint/decision/1fc090de-8808-4926-a181-4b9509a76fb6>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#operationIndex> "1"^^<http://www.w3.org/2001/XMLSchema#int> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/verification/17e0f047-55f5-4b8f-b45c-289035521738>
+    a <https://ilc.cnr.it/klab/ontology/lexint/publication#Verification>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:07.385492175Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:07.385492175Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#wasAssociatedWith> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#verifiesPublication> <https://lexo.ilc.cnr.it/id/lexint/publication/8f6d5866-ce4f-4a86-94f3-db5a020f1804>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#hasReport> <https://lexo.ilc.cnr.it/id/lexint/report/c5dfc25c-d284-4ff2-8002-851e96320a56>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#username> "dsh-test-editor";
+    <http://www.w3.org/ns/prov#startedAtTime> "2026-12-02T08:42:07.385492175Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#endedAtTime> "2026-12-02T08:42:07.385492175Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#identityAssurance> "DECLARED" .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/report/c5dfc25c-d284-4ff2-8002-851e96320a56> a
+      <https://ilc.cnr.it/klab/ontology/lexint/publication#AuditReport>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/description> "{\"errorCodes\":[],\"missing\":[],\"outcome\":\"PASS\",\"unexpected\":[]}";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:07.386839592Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:07.386839592Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#hasOutcome> <https://ilc.cnr.it/klab/ontology/lexint/publication#pass>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#missingTripleCount> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#unexpectedTripleCount> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#auditScope> "SNAPSHOT";
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#checkedActive> false .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/version/e5d33b48-21ed-41a3-9c3c-e977573bdfa6> a
+      <http://www.w3.org/ns/prov#Entity>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:08.221969217Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:07.503295050Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#wasGeneratedBy> <https://lexo.ilc.cnr.it/id/lexint/publication/da8b20f4-670b-41cc-9f3f-86cdcf91cfc7>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#language> "it";
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#versionCode> "v000003";
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#versionState> "CURRENT";
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#snapshotGraph> <https://lexo.ilc.cnr.it/graphs/lexical/lexint/snapshots/it/v000003>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#snapshotTripleCount> "12"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#etag> "\"447e840a-9ce4-428d-bcc8-b21c72117267\"";
+    <http://www.w3.org/ns/prov#wasAttributedTo> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf>;
+    <http://www.w3.org/ns/prov#wasRevisionOf> <https://lexo.ilc.cnr.it/id/lexint/version/6d9575fe-dd63-40bf-94c8-10260bb142d6> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/publication/da8b20f4-670b-41cc-9f3f-86cdcf91cfc7>
+    a <https://ilc.cnr.it/klab/ontology/lexint/publication#Publication>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:08.206062092Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:08.206062092Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#used> <https://lexo.ilc.cnr.it/id/lexint/version/6d9575fe-dd63-40bf-94c8-10260bb142d6>;
+    <http://www.w3.org/ns/prov#wasAssociatedWith> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#hasOperation> <https://lexo.ilc.cnr.it/id/lexint/operation/90c4316b-cead-4420-bfe2-141b79882238>,
+      <https://lexo.ilc.cnr.it/id/lexint/operation/688b8d34-6105-480c-805e-1f042e830d97>,
+      <https://lexo.ilc.cnr.it/id/lexint/operation/cf16f4e2-2c95-4baf-a6f5-f52f0d44668e>,
+      <https://lexo.ilc.cnr.it/id/lexint/operation/f81cc3b5-5f7f-4cab-9d36-048f7bb91dfe>,
+      <https://lexo.ilc.cnr.it/id/lexint/operation/be91596b-7bcf-41e9-aa3c-05a6a3ab4072>,
+      <https://lexo.ilc.cnr.it/id/lexint/operation/8ebc623f-843d-4964-b0ca-6190a50bd57e>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#sourceVersion> <https://lexo.ilc.cnr.it/id/lexint/version/6d9575fe-dd63-40bf-94c8-10260bb142d6>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#targetVersion> <https://lexo.ilc.cnr.it/id/lexint/version/e5d33b48-21ed-41a3-9c3c-e977573bdfa6>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#username> "dsh-test-editor";
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#language> "it";
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#etag> "\"b38eced5-d8fa-45b8-9f97-44b29994933e\"";
+    <http://www.w3.org/ns/prov#startedAtTime> "2026-12-02T08:42:08.206062092Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#endedAtTime> "2026-12-02T08:42:08.206062092Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#idempotencyHash> "72fafece646a1e0ebec7fd90c22e8a23aa77fd1f8ebab27e265f3bacbcbff003";
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#payloadHash> "3c99715eb2278ecc545f1296da360dccc53d21cb98bf0294d33321166c5fd8da";
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#identityAssurance> "DECLARED" .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/operation/90c4316b-cead-4420-bfe2-141b79882238>
+    a <https://ilc.cnr.it/klab/ontology/lexint/publication#Operation>, <https://ilc.cnr.it/klab/ontology/lexint/publication#Insertion>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:08.208144092Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:08.208144092Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#targetAssertion> <https://lexo.ilc.cnr.it/id/lexint/target/1058bb28-e15e-4af2-b29a-7902ea8eef0f>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#authorizedBy> <https://lexo.ilc.cnr.it/id/lexint/decision/c0f7c254-88a1-45bb-a907-1341ffa95129>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#operationIndex> "0"^^<http://www.w3.org/2001/XMLSchema#int> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/operation/688b8d34-6105-480c-805e-1f042e830d97>
+    a <https://ilc.cnr.it/klab/ontology/lexint/publication#Operation>, <https://ilc.cnr.it/klab/ontology/lexint/publication#Insertion>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:08.210007259Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:08.210007259Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#targetAssertion> <https://lexo.ilc.cnr.it/id/lexint/target/456f98cf-97ad-4962-bf9f-2ce63decfc32>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#authorizedBy> <https://lexo.ilc.cnr.it/id/lexint/decision/c0f7c254-88a1-45bb-a907-1341ffa95129>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#operationIndex> "1"^^<http://www.w3.org/2001/XMLSchema#int> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/operation/cf16f4e2-2c95-4baf-a6f5-f52f0d44668e>
+    a <https://ilc.cnr.it/klab/ontology/lexint/publication#Operation>, <https://ilc.cnr.it/klab/ontology/lexint/publication#Insertion>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:08.211846175Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:08.211846175Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#targetAssertion> <https://lexo.ilc.cnr.it/id/lexint/target/bf29062e-99e5-4157-9d5b-dd297cd6772e>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#authorizedBy> <https://lexo.ilc.cnr.it/id/lexint/decision/c0f7c254-88a1-45bb-a907-1341ffa95129>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#operationIndex> "2"^^<http://www.w3.org/2001/XMLSchema#int> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/operation/f81cc3b5-5f7f-4cab-9d36-048f7bb91dfe>
+    a <https://ilc.cnr.it/klab/ontology/lexint/publication#Operation>, <https://ilc.cnr.it/klab/ontology/lexint/publication#Insertion>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:08.213602550Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:08.213602550Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#targetAssertion> <https://lexo.ilc.cnr.it/id/lexint/target/d77f5ad9-e066-4865-bfe1-71086f153747>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#authorizedBy> <https://lexo.ilc.cnr.it/id/lexint/decision/c0f7c254-88a1-45bb-a907-1341ffa95129>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#operationIndex> "3"^^<http://www.w3.org/2001/XMLSchema#int> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/operation/be91596b-7bcf-41e9-aa3c-05a6a3ab4072>
+    a <https://ilc.cnr.it/klab/ontology/lexint/publication#Operation>, <https://ilc.cnr.it/klab/ontology/lexint/publication#Insertion>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:08.215312634Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:08.215312634Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#targetAssertion> <https://lexo.ilc.cnr.it/id/lexint/target/e3dd1965-9c06-4b71-9cfb-f76c185356d8>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#authorizedBy> <https://lexo.ilc.cnr.it/id/lexint/decision/c0f7c254-88a1-45bb-a907-1341ffa95129>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#operationIndex> "4"^^<http://www.w3.org/2001/XMLSchema#int> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/operation/8ebc623f-843d-4964-b0ca-6190a50bd57e>
+    a <https://ilc.cnr.it/klab/ontology/lexint/publication#Operation>, <https://ilc.cnr.it/klab/ontology/lexint/publication#Insertion>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:08.217071509Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:08.217071509Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#targetAssertion> <https://lexo.ilc.cnr.it/id/lexint/target/eddae620-7007-4f93-bf50-1ee364614053>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#authorizedBy> <https://lexo.ilc.cnr.it/id/lexint/decision/c0f7c254-88a1-45bb-a907-1341ffa95129>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#operationIndex> "5"^^<http://www.w3.org/2001/XMLSchema#int> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/verification/46e84f89-8081-4ad6-b735-2702d390724b>
+    a <https://ilc.cnr.it/klab/ontology/lexint/publication#Verification>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:08.224317509Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:08.224317509Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#wasAssociatedWith> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#verifiesPublication> <https://lexo.ilc.cnr.it/id/lexint/publication/da8b20f4-670b-41cc-9f3f-86cdcf91cfc7>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#hasReport> <https://lexo.ilc.cnr.it/id/lexint/report/aefb7070-31ec-4733-b59e-ff1c87a024d4>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#username> "dsh-test-editor";
+    <http://www.w3.org/ns/prov#startedAtTime> "2026-12-02T08:42:08.224317509Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#endedAtTime> "2026-12-02T08:42:08.224317509Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#identityAssurance> "DECLARED" .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/report/aefb7070-31ec-4733-b59e-ff1c87a024d4> a
+      <https://ilc.cnr.it/klab/ontology/lexint/publication#AuditReport>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/description> "{\"errorCodes\":[],\"missing\":[],\"outcome\":\"PASS\",\"unexpected\":[]}";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:08.225617509Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:08.225617509Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#hasOutcome> <https://ilc.cnr.it/klab/ontology/lexint/publication#pass>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#missingTripleCount> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#unexpectedTripleCount> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#auditScope> "SNAPSHOT";
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#checkedActive> false .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/verification/04752653-87bc-44de-8422-fc5973b10a31>
+    a <https://ilc.cnr.it/klab/ontology/lexint/publication#Verification>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:08.418174842Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:08.418174842Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#wasAssociatedWith> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#verifiesPublication> <https://lexo.ilc.cnr.it/id/lexint/publication/8f6d5866-ce4f-4a86-94f3-db5a020f1804>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#hasReport> <https://lexo.ilc.cnr.it/id/lexint/report/47f84806-2892-49ad-8676-0ec25bc8b7f4>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#username> "dsh-test-editor";
+    <http://www.w3.org/ns/prov#startedAtTime> "2026-12-02T08:42:08.418174842Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#endedAtTime> "2026-12-02T08:42:08.418174842Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#identityAssurance> "DECLARED" .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/report/47f84806-2892-49ad-8676-0ec25bc8b7f4> a
+      <https://ilc.cnr.it/klab/ontology/lexint/publication#AuditReport>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/description> "{\"errorCodes\":[],\"missing\":[],\"outcome\":\"PASS\",\"unexpected\":[]}";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:08.422147550Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:08.422147550Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#hasOutcome> <https://ilc.cnr.it/klab/ontology/lexint/publication#pass>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#missingTripleCount> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#unexpectedTripleCount> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#auditScope> "SNAPSHOT";
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#checkedActive> false .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/verification/83c4fdce-cbca-4a21-8fb1-2d1991d8f865>
+    a <https://ilc.cnr.it/klab/ontology/lexint/publication#Verification>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:09.187595759Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:09.187595759Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#wasAssociatedWith> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#verifiesPublication> <https://lexo.ilc.cnr.it/id/lexint/publication/da8b20f4-670b-41cc-9f3f-86cdcf91cfc7>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#hasReport> <https://lexo.ilc.cnr.it/id/lexint/report/306be6e2-27f4-4b73-8e9e-30f569bbc44c>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#username> "dsh-test-editor";
+    <http://www.w3.org/ns/prov#startedAtTime> "2026-12-02T08:42:09.187595759Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#endedAtTime> "2026-12-02T08:42:09.187595759Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#identityAssurance> "DECLARED" .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/report/306be6e2-27f4-4b73-8e9e-30f569bbc44c> a
+      <https://ilc.cnr.it/klab/ontology/lexint/publication#AuditReport>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/description> "{\"errorCodes\":[],\"missing\":[],\"outcome\":\"PASS\",\"unexpected\":[]}";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:09.189335134Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:09.189335134Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#hasOutcome> <https://ilc.cnr.it/klab/ontology/lexint/publication#pass>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#missingTripleCount> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger>;
+    <https://ilc.cnr.it/klab/ontology/lexint/publication#unexpectedTripleCount> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#auditScope> "SNAPSHOT";
+    <https://lexo.ilc.cnr.it/vocabulary/lexint-management#checkedActive> false .
+}
+
+<https://lexo.ilc.cnr.it/graphs/lexical/lexint/records> {
+  <https://lexo.ilc.cnr.it/id/lexint/claim/18764b80-ee82-412d-a347-24a33f71bb4d> a <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#InterpretiveClaim>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/description> "Retrospective record of the demonstrative V1 ratio assertion";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:06.650590966Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:06.650590966Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#targetAssertion> <https://lexo.ilc.cnr.it/id/lexint/target/daec4642-81ed-42ca-8393-45fba0ec60ba>;
+    <http://www.w3.org/ns/prov#wasAttributedTo> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/target/daec4642-81ed-42ca-8393-45fba0ec60ba> a
+      <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement>, <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#TargetAssertion>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://example.org/dsh2027/razza>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <http://lari-datasets.ilc.cnr.it/lemonEty#etymology>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://example.org/dsh2027/etyRatio>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:06.653222633Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:06.653222633Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#wasAttributedTo> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/claim/f8128f88-2572-41f5-a434-53ddd9beed4f> a <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#InterpretiveClaim>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/description> "Demonstrative haraz proposal; no truth claim is made";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:06.717246466Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:06.717246466Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#wasDerivedFrom> <https://example.org/dsh2027/source/contini-1959>,
+      <https://example.org/dsh2027/source/sabatini-1962>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#targetAssertion> <https://lexo.ilc.cnr.it/id/lexint/target/1dea0f0a-67a4-4eec-9c60-192cf219c005>;
+    <http://www.w3.org/ns/prov#wasAttributedTo> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/target/1dea0f0a-67a4-4eec-9c60-192cf219c005> a
+      <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement>, <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#TargetAssertion>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://example.org/dsh2027/razza>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <http://lari-datasets.ilc.cnr.it/lemonEty#etymology>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://example.org/dsh2027/etyHaraz>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:06.719639383Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:06.719639383Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#wasAttributedTo> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/decision/5a19c413-973c-4e76-82e2-9f399028066e>
+    a <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#LexicographicDecision>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/description> "Replace the demonstrative V1 assertion in V2";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:06.848921383Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:06.788054633Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#wasAssociatedWith> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#concernsClaim> <https://lexo.ilc.cnr.it/id/lexint/claim/18764b80-ee82-412d-a347-24a33f71bb4d>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#decisionOutcome> <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#replaced>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#appliesToVersion> <https://lexo.ilc.cnr.it/id/lexint/version/6d9575fe-dd63-40bf-94c8-10260bb142d6>;
+    <http://www.w3.org/ns/prov#startedAtTime> "2026-12-02T08:42:06.788054633Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#endedAtTime> "2026-12-02T08:42:06.848921383Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/decision/1fc090de-8808-4926-a181-4b9509a76fb6>
+    a <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#LexicographicDecision>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/description> "Adopt the demonstrative haraz assertion in V2";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:06.982034466Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:06.921286633Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#wasAssociatedWith> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#concernsClaim> <https://lexo.ilc.cnr.it/id/lexint/claim/f8128f88-2572-41f5-a434-53ddd9beed4f>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#decisionOutcome> <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#adopted>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#appliesToVersion> <https://lexo.ilc.cnr.it/id/lexint/version/6d9575fe-dd63-40bf-94c8-10260bb142d6>;
+    <http://www.w3.org/ns/prov#startedAtTime> "2026-12-02T08:42:06.921286633Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#endedAtTime> "2026-12-02T08:42:06.982034466Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/claim/bff131a2-b26b-4948-8d97-b7dc4b215ccc> a <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#InterpretiveClaim>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/description> "Contrasted sources do not necessarily imply distinct senses";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:07.045677508Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:07.045677508Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#wasDerivedFrom> <https://www.cdec.it/formazione/percorsi/per-la-storia-della-shoah/i-testi-programmatici-del-razzismo-e-dellantisemitismo-fascista/>,
+      <https://www.senato.it/istituzione/la-costituzione/principi-fondamentali/articolo-3>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#targetAssertion> <https://lexo.ilc.cnr.it/id/lexint/target/3a2b7f02-8bc1-42f4-a914-798170baf0c5>,
+      <https://lexo.ilc.cnr.it/id/lexint/target/104f583e-84e8-4787-8a5d-663e01ad586b>, <https://lexo.ilc.cnr.it/id/lexint/target/b88f0590-dd5b-4155-97b6-af25b5c42bed>;
+    <http://www.w3.org/ns/prov#wasAttributedTo> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/target/3a2b7f02-8bc1-42f4-a914-798170baf0c5> a
+      <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement>, <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#TargetAssertion>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://example.org/dsh2027/senseCandidateA>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <http://www.w3.org/ns/lemon/ontolex#LexicalSense>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:07.048183591Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:07.048183591Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#wasAttributedTo> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/target/104f583e-84e8-4787-8a5d-663e01ad586b> a
+      <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement>, <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#TargetAssertion>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://example.org/dsh2027/razza>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <http://www.w3.org/ns/lemon/ontolex#sense>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://example.org/dsh2027/senseCandidateA>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:07.050353341Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:07.050353341Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#wasAttributedTo> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/target/b88f0590-dd5b-4155-97b6-af25b5c42bed> a
+      <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement>, <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#TargetAssertion>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://example.org/dsh2027/senseCandidateA>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <http://www.w3.org/ns/lemon/ontolex#reference>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://example.org/dsh2027/conceptCandidateA>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:07.052774216Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:07.052774216Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#wasAttributedTo> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/decision/4a6c6c4e-f0aa-4c38-b860-e9d64714e543>
+    a <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#LexicographicDecision>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/description> "The proposed sense remains unresolved";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:07.197978841Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:07.130176591Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#wasAssociatedWith> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#concernsClaim> <https://lexo.ilc.cnr.it/id/lexint/claim/bff131a2-b26b-4948-8d97-b7dc4b215ccc>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#decisionOutcome> <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#suspended>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#appliesToVersion> <https://lexo.ilc.cnr.it/id/lexint/version/6d9575fe-dd63-40bf-94c8-10260bb142d6>;
+    <http://www.w3.org/ns/prov#startedAtTime> "2026-12-02T08:42:07.130176591Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#endedAtTime> "2026-12-02T08:42:07.197978841Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/decision/b011aa01-f608-462d-91cc-3b04db9c773e>
+    a <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#LexicographicDecision>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/description> "Retain the one-sense proposal as unresolved in V3";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:07.607830550Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:07.555371633Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#wasAssociatedWith> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#concernsClaim> <https://lexo.ilc.cnr.it/id/lexint/claim/bff131a2-b26b-4948-8d97-b7dc4b215ccc>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#decisionOutcome> <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#suspended>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#appliesToVersion> <https://lexo.ilc.cnr.it/id/lexint/version/e5d33b48-21ed-41a3-9c3c-e977573bdfa6>;
+    <http://www.w3.org/ns/prov#startedAtTime> "2026-12-02T08:42:07.555371633Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#endedAtTime> "2026-12-02T08:42:07.607830550Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/claim/0e9fdf2b-ce24-4fe6-9f8f-2ae59f2d0821> a <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#InterpretiveClaim>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/description> "Hypothetical alternative two-sense analysis; no historical truth claim";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:07.669837467Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:07.669837467Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#wasDerivedFrom> <https://www.cdec.it/formazione/percorsi/per-la-storia-della-shoah/i-testi-programmatici-del-razzismo-e-dellantisemitismo-fascista/>,
+      <https://www.senato.it/istituzione/la-costituzione/principi-fondamentali/articolo-3>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#targetAssertion> <https://lexo.ilc.cnr.it/id/lexint/target/1058bb28-e15e-4af2-b29a-7902ea8eef0f>,
+      <https://lexo.ilc.cnr.it/id/lexint/target/bf29062e-99e5-4157-9d5b-dd297cd6772e>, <https://lexo.ilc.cnr.it/id/lexint/target/e3dd1965-9c06-4b71-9cfb-f76c185356d8>,
+      <https://lexo.ilc.cnr.it/id/lexint/target/eddae620-7007-4f93-bf50-1ee364614053>, <https://lexo.ilc.cnr.it/id/lexint/target/d77f5ad9-e066-4865-bfe1-71086f153747>,
+      <https://lexo.ilc.cnr.it/id/lexint/target/456f98cf-97ad-4962-bf9f-2ce63decfc32>;
+    <http://www.w3.org/ns/prov#wasAttributedTo> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/target/1058bb28-e15e-4af2-b29a-7902ea8eef0f> a
+      <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement>, <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#TargetAssertion>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://example.org/dsh2027/senseCandidateB>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <http://www.w3.org/ns/lemon/ontolex#LexicalSense>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:07.671915342Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:07.671915342Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#wasAttributedTo> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/target/bf29062e-99e5-4157-9d5b-dd297cd6772e> a
+      <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement>, <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#TargetAssertion>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://example.org/dsh2027/razza>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <http://www.w3.org/ns/lemon/ontolex#sense>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://example.org/dsh2027/senseCandidateB>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:07.673664758Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:07.673664758Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#wasAttributedTo> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/target/e3dd1965-9c06-4b71-9cfb-f76c185356d8> a
+      <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement>, <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#TargetAssertion>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://example.org/dsh2027/senseCandidateB>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <http://www.w3.org/ns/lemon/ontolex#reference>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://example.org/dsh2027/conceptCandidateB>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:07.675509633Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:07.675509633Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#wasAttributedTo> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/target/eddae620-7007-4f93-bf50-1ee364614053> a
+      <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement>, <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#TargetAssertion>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://example.org/dsh2027/senseCandidateC>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <http://www.w3.org/ns/lemon/ontolex#LexicalSense>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:07.677302925Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:07.677302925Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#wasAttributedTo> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/target/d77f5ad9-e066-4865-bfe1-71086f153747> a
+      <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement>, <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#TargetAssertion>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://example.org/dsh2027/razza>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <http://www.w3.org/ns/lemon/ontolex#sense>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://example.org/dsh2027/senseCandidateC>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:07.679112717Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:07.679112717Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#wasAttributedTo> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/target/456f98cf-97ad-4962-bf9f-2ce63decfc32> a
+      <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement>, <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#TargetAssertion>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://example.org/dsh2027/senseCandidateC>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <http://www.w3.org/ns/lemon/ontolex#reference>;
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://example.org/dsh2027/conceptCandidateC>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:07.680901050Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:07.680901050Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#wasAttributedTo> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf> .
+  
+  <https://lexo.ilc.cnr.it/id/lexint/decision/c0f7c254-88a1-45bb-a907-1341ffa95129>
+    a <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#LexicographicDecision>;
+    <http://purl.org/dc/terms/creator> "dsh-test-editor";
+    <http://purl.org/dc/terms/description> "Hypothetically adopt the complete two-sense analysis";
+    <http://purl.org/dc/terms/modified> "2026-12-02T08:42:07.824917967Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://purl.org/dc/terms/created> "2026-12-02T08:42:07.774729842Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#wasAssociatedWith> <https://lexo.ilc.cnr.it/id/lexint/agent/2706fe15769f93759eefaa32098c18ac7788b309093aa0da95a49f4670e47fbf>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#concernsClaim> <https://lexo.ilc.cnr.it/id/lexint/claim/0e9fdf2b-ce24-4fe6-9f8f-2ae59f2d0821>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#decisionOutcome> <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#adopted>;
+    <https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#appliesToVersion> <https://lexo.ilc.cnr.it/id/lexint/version/e5d33b48-21ed-41a3-9c3c-e977573bdfa6>;
+    <http://www.w3.org/ns/prov#startedAtTime> "2026-12-02T08:42:07.774729842Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    <http://www.w3.org/ns/prov#endedAtTime> "2026-12-02T08:42:07.824917967Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+}
+
+<https://lexo.ilc.cnr.it/graphs/lexical/lexint/snapshots/it/v000001> {
+  <https://example.org/dsh2027/razza> a <http://www.w3.org/ns/lemon/ontolex#LexicalEntry>;
+    <http://www.w3.org/2000/01/rdf-schema#label> "razza"@it;
+    <http://purl.org/dc/terms/language> "it";
+    <http://lari-datasets.ilc.cnr.it/lemonEty#etymology> <https://example.org/dsh2027/etyRatio> .
+  
+  <https://example.org/dsh2027/unrelatedEntry> a <http://www.w3.org/ns/lemon/ontolex#LexicalEntry>;
+    <http://www.w3.org/2000/01/rdf-schema#label> "controllo invariato"@it .
+}
+
+<https://lexo.ilc.cnr.it/graphs/lexical/lexint/snapshots/it/v000002> {
+  <https://example.org/dsh2027/razza> a <http://www.w3.org/ns/lemon/ontolex#LexicalEntry>;
+    <http://www.w3.org/2000/01/rdf-schema#label> "razza"@it;
+    <http://purl.org/dc/terms/language> "it";
+    <http://lari-datasets.ilc.cnr.it/lemonEty#etymology> <https://example.org/dsh2027/etyHaraz> .
+  
+  <https://example.org/dsh2027/unrelatedEntry> a <http://www.w3.org/ns/lemon/ontolex#LexicalEntry>;
+    <http://www.w3.org/2000/01/rdf-schema#label> "controllo invariato"@it .
+}
+
+<https://lexo.ilc.cnr.it/graphs/lexical/lexint/snapshots/it/v000003> {
+  <https://example.org/dsh2027/razza> a <http://www.w3.org/ns/lemon/ontolex#LexicalEntry>;
+    <http://www.w3.org/2000/01/rdf-schema#label> "razza"@it;
+    <http://www.w3.org/ns/lemon/ontolex#sense> <https://example.org/dsh2027/senseCandidateB>,
+      <https://example.org/dsh2027/senseCandidateC>;
+    <http://purl.org/dc/terms/language> "it";
+    <http://lari-datasets.ilc.cnr.it/lemonEty#etymology> <https://example.org/dsh2027/etyHaraz> .
+  
+  <https://example.org/dsh2027/unrelatedEntry> a <http://www.w3.org/ns/lemon/ontolex#LexicalEntry>;
+    <http://www.w3.org/2000/01/rdf-schema#label> "controllo invariato"@it .
+  
+  <https://example.org/dsh2027/senseCandidateB> a <http://www.w3.org/ns/lemon/ontolex#LexicalSense>;
+    <http://www.w3.org/ns/lemon/ontolex#reference> <https://example.org/dsh2027/conceptCandidateB> .
+  
+  <https://example.org/dsh2027/senseCandidateC> a <http://www.w3.org/ns/lemon/ontolex#LexicalSense>;
+    <http://www.w3.org/ns/lemon/ontolex#reference> <https://example.org/dsh2027/conceptCandidateC> .
+}
