@@ -33,3 +33,7 @@ Keep this recorded archive unchanged. A subsequent experimental run must have a 
 ## Extended evaluation (2 December 2026)
 
 The extended run repeats all twelve original tests and adds T13 (longitudinal semantic revision), with 13/13 operational tests, 7/7 exact competency questions and 3/3 comparison counterexamples detected. See the [run report and full archive](./runs/dsh2027-20261202T084017Z-17041/README.md) or [download the original ZIP](./runs/dsh2027-20261202T084017Z-17041/dsh2027-lexint-evaluation-dsh2027-20261202T084017Z-17041.zip). The original November run remains unchanged.
+
+## Supplement S4: live evaluation on an existing lexical resource (3 December 2026)
+
+[LiLa T14-LILA: report, source attribution and complete archive](./supplements/s4-lila-live-20261203/README.md). A simulated revision of the published RDF description of Latin *rōdō* exercised nine cases and 53 assertions in a dedicated GraphDB/LexO-server stack. The original runs and counts remain unchanged.

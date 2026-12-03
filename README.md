@@ -66,3 +66,7 @@ The pages have no runtime dependency on LexO-server or GraphDB. They can be open
 
 - [LexInt vocabulary and examples](https://github.com/andreabellandi/LexInt)
 - [LexO-server](https://github.com/andreabellandi/LexO-server)
+
+## Supplementary evaluation on an existing lexical resource
+
+[Supplement S4 — LiLa (T14-LILA)](./evaluation/supplements/s4-lila-live-20261203/README.md) records a separate live run on an authentic 39-triple etymological RDF extract of Latin *rōdō*: all nine cases and 53 assertions met their expected outcomes. The archived results distinguish publication integrity from linguistic completeness and preserve the original *razza* experiments unchanged.
