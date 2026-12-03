@@ -1,0 +1,908 @@
+{
+  "run_id": "dsh2027-20261203T110225Z-28940",
+  "original_run_id": "dsh2027-20261202T084017Z-17041",
+  "scope": "Checks of supplied full live GraphDB replication archive; separate offline replay of its T13 RDF exports. No live execution by reviewer.",
+  "archive_sha256": "ecd715e48665ea5d909fbabe43ede28f199985dd9610ba035ddac16f734fc6da",
+  "archive_checksums": {
+    "checked": 196,
+    "mismatches": 0,
+    "unlisted": 0
+  },
+  "manifest_checksums": {
+    "inputs": 44,
+    "outputs": 133,
+    "mismatches": 0
+  },
+  "summary": {
+    "run_id": "dsh2027-20261203T110225Z-28940",
+    "timestamp_utc": "2026-12-03T11:03:55.839438555Z",
+    "mode": "all",
+    "commit_sha": "1d139eeafcea2e03966281cbf732da2939b027a7",
+    "worktree_dirty": false,
+    "software_revision": "1d139eeafcea2e03966281cbf732da2939b027a7",
+    "git_branch": "detached",
+    "graphdb_version": "10.8.14",
+    "java_version": "17.0.20.1",
+    "maven_version": "3.9.16",
+    "tomcat_version": "9.0.121",
+    "application_java_target": "8",
+    "rdf4j_version": "3.7.6",
+    "identity_assurance": "DECLARED",
+    "oracle_sha256": "8f65dc4b0e825298fde6b2b9ad86d280818dbe2e7aa6cd7d8c460d0aa1883d87",
+    "test_counts": {
+      "PASSED": 13,
+      "FAILED": 0,
+      "BLOCKED": 0,
+      "NOT_RUN": 0
+    },
+    "counterexamples_executed": 3,
+    "competency_questions_exact": 7,
+    "t09_components": {
+      "T09-L0": "PASSED",
+      "T09-GraphDB": "PASSED",
+      "overall_T09": "PASSED",
+      "rollback_digest_equal": true,
+      "ordinary_success_http": 201
+    },
+    "default_graph_empty": true,
+    "graph_scope": "https://lexo.ilc.cnr.it/graphs/lexical/lexica/it",
+    "sanitized_configuration": {
+      "base_url": "http://lexo:8080/LexO-server/service",
+      "repository": "http://graphdb:7200/repositories/LexOLexica",
+      "managed_publication": true,
+      "graphdb_host_port_published": false
+    },
+    "container_images": {
+      "graphdb": "ontotext/graphdb:10.8.14",
+      "graphdb_id": "sha256:506096f8b30c44994d457551f668fa1283596cfc7098bdb915f9b6b708ec2f44",
+      "lexo": "lexo-dsh2027:local",
+      "lexo_id": "sha256:1faf55d63b6a33019e148dec7d6c1fd4f37c2fca637789dafaae75f866f7ce30",
+      "evaluator": "maven:3.9.16-eclipse-temurin-17",
+      "evaluator_id": "sha256:1a352420f7aba21f5ad08df31bab55f74c013fb491f1ae8ab1dd7ff9ed698584"
+    }
+  },
+  "test_assertions": {
+    "T01": {
+      "count": 21,
+      "passed": 21
+    },
+    "T02": {
+      "count": 9,
+      "passed": 9
+    },
+    "T03": {
+      "count": 5,
+      "passed": 5
+    },
+    "T04": {
+      "count": 5,
+      "passed": 5
+    },
+    "T05": {
+      "count": 3,
+      "passed": 3
+    },
+    "T06": {
+      "count": 2,
+      "passed": 2
+    },
+    "T07": {
+      "count": 5,
+      "passed": 5
+    },
+    "T08": {
+      "count": 5,
+      "passed": 5
+    },
+    "T09": {
+      "count": 11,
+      "passed": 11
+    },
+    "T10": {
+      "count": 7,
+      "passed": 7
+    },
+    "T11": {
+      "count": 6,
+      "passed": 6
+    },
+    "T12": {
+      "count": 8,
+      "passed": 8
+    },
+    "T13": {
+      "count": 34,
+      "passed": 34
+    }
+  },
+  "snapshot_checks": {
+    "V1": {
+      "expected": 6,
+      "observed": 6,
+      "exact": true
+    },
+    "V2": {
+      "expected": 6,
+      "observed": 6,
+      "exact": true
+    },
+    "V3": {
+      "expected": 12,
+      "observed": 12,
+      "exact": true
+    }
+  },
+  "active_unchanged_after_fault": true,
+  "audits": {
+    "valid_V1_V2": {
+      "outcome": "PASS",
+      "insertions": 1,
+      "deletions": 1,
+      "missing_count": 0,
+      "unexpected_count": 0,
+      "missing": [],
+      "unexpected": []
+    },
+    "valid_V2_V3": {
+      "outcome": "PASS",
+      "insertions": 6,
+      "deletions": 0,
+      "missing_count": 0,
+      "unexpected_count": 0,
+      "missing": [],
+      "unexpected": []
+    },
+    "after_V1_V2": {
+      "outcome": "PASS",
+      "insertions": 1,
+      "deletions": 1,
+      "missing_count": 0,
+      "unexpected_count": 0,
+      "missing": [],
+      "unexpected": []
+    },
+    "after_V2_V3": {
+      "outcome": "FAIL",
+      "insertions": 6,
+      "deletions": 0,
+      "missing_count": 1,
+      "unexpected_count": 0,
+      "missing": [
+        [
+          "https://example.org/dsh2027/senseCandidateB",
+          "http://www.w3.org/ns/lemon/ontolex#reference",
+          "https://example.org/dsh2027/conceptCandidateB"
+        ]
+      ],
+      "unexpected": []
+    }
+  },
+  "competency_questions_offline": {
+    "CQ8": {
+      "status": "EXACT",
+      "expected_rows": 4,
+      "observed_rows": 4,
+      "missing_rows": 0,
+      "unexpected_rows": 0,
+      "variables": [
+        "versionCode",
+        "claim",
+        "description",
+        "decision",
+        "outcome",
+        "sense"
+      ],
+      "expected": [
+        {
+          "versionCode": {
+            "type": "literal",
+            "value": "v000002",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "claim": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/claim/6838d4d6-e685-4c78-a22f-0f97013ac744"
+          },
+          "description": {
+            "type": "literal",
+            "value": "Contrasted sources do not necessarily imply distinct senses",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "decision": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/decision/ed8557e3-eef9-4400-9a38-9880baa7ace5"
+          },
+          "outcome": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#suspended"
+          },
+          "sense": {
+            "type": "uri",
+            "value": "https://example.org/dsh2027/senseCandidateA"
+          }
+        },
+        {
+          "versionCode": {
+            "type": "literal",
+            "value": "v000003",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "claim": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/claim/6838d4d6-e685-4c78-a22f-0f97013ac744"
+          },
+          "description": {
+            "type": "literal",
+            "value": "Contrasted sources do not necessarily imply distinct senses",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "decision": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/decision/37a07f48-f7db-4802-98ed-0c3843043a83"
+          },
+          "outcome": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#suspended"
+          },
+          "sense": {
+            "type": "uri",
+            "value": "https://example.org/dsh2027/senseCandidateA"
+          }
+        },
+        {
+          "versionCode": {
+            "type": "literal",
+            "value": "v000003",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "claim": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/claim/b76a2d5e-a130-4702-ba9a-3d5192e0e283"
+          },
+          "description": {
+            "type": "literal",
+            "value": "Hypothetical alternative two-sense analysis; no historical truth claim",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "decision": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/decision/19ea1e79-16ba-4dfc-979e-d9c1b1dcba3c"
+          },
+          "outcome": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#adopted"
+          },
+          "sense": {
+            "type": "uri",
+            "value": "https://example.org/dsh2027/senseCandidateB"
+          }
+        },
+        {
+          "versionCode": {
+            "type": "literal",
+            "value": "v000003",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "claim": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/claim/b76a2d5e-a130-4702-ba9a-3d5192e0e283"
+          },
+          "description": {
+            "type": "literal",
+            "value": "Hypothetical alternative two-sense analysis; no historical truth claim",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "decision": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/decision/19ea1e79-16ba-4dfc-979e-d9c1b1dcba3c"
+          },
+          "outcome": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#adopted"
+          },
+          "sense": {
+            "type": "uri",
+            "value": "https://example.org/dsh2027/senseCandidateC"
+          }
+        }
+      ],
+      "observed": [
+        {
+          "versionCode": {
+            "type": "literal",
+            "value": "v000002",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "claim": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/claim/6838d4d6-e685-4c78-a22f-0f97013ac744"
+          },
+          "description": {
+            "type": "literal",
+            "value": "Contrasted sources do not necessarily imply distinct senses",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "decision": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/decision/ed8557e3-eef9-4400-9a38-9880baa7ace5"
+          },
+          "outcome": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#suspended"
+          },
+          "sense": {
+            "type": "uri",
+            "value": "https://example.org/dsh2027/senseCandidateA"
+          }
+        },
+        {
+          "versionCode": {
+            "type": "literal",
+            "value": "v000003",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "claim": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/claim/6838d4d6-e685-4c78-a22f-0f97013ac744"
+          },
+          "description": {
+            "type": "literal",
+            "value": "Contrasted sources do not necessarily imply distinct senses",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "decision": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/decision/37a07f48-f7db-4802-98ed-0c3843043a83"
+          },
+          "outcome": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#suspended"
+          },
+          "sense": {
+            "type": "uri",
+            "value": "https://example.org/dsh2027/senseCandidateA"
+          }
+        },
+        {
+          "versionCode": {
+            "type": "literal",
+            "value": "v000003",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "claim": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/claim/b76a2d5e-a130-4702-ba9a-3d5192e0e283"
+          },
+          "description": {
+            "type": "literal",
+            "value": "Hypothetical alternative two-sense analysis; no historical truth claim",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "decision": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/decision/19ea1e79-16ba-4dfc-979e-d9c1b1dcba3c"
+          },
+          "outcome": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#adopted"
+          },
+          "sense": {
+            "type": "uri",
+            "value": "https://example.org/dsh2027/senseCandidateB"
+          }
+        },
+        {
+          "versionCode": {
+            "type": "literal",
+            "value": "v000003",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "claim": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/claim/b76a2d5e-a130-4702-ba9a-3d5192e0e283"
+          },
+          "description": {
+            "type": "literal",
+            "value": "Hypothetical alternative two-sense analysis; no historical truth claim",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "decision": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/decision/19ea1e79-16ba-4dfc-979e-d9c1b1dcba3c"
+          },
+          "outcome": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#adopted"
+          },
+          "sense": {
+            "type": "uri",
+            "value": "https://example.org/dsh2027/senseCandidateC"
+          }
+        }
+      ],
+      "mutation_checks": {
+        "missing_row": true,
+        "duplicate_row": true,
+        "wrong_version": true
+      }
+    },
+    "CQ9": {
+      "status": "EXACT",
+      "expected_rows": 6,
+      "observed_rows": 6,
+      "missing_rows": 0,
+      "unexpected_rows": 0,
+      "variables": [
+        "versionCode",
+        "claim",
+        "decision",
+        "outcome",
+        "sense",
+        "source",
+        "materialized",
+        "authorizedInsertion"
+      ],
+      "expected": [
+        {
+          "versionCode": {
+            "type": "literal",
+            "value": "v000003",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "claim": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/claim/6838d4d6-e685-4c78-a22f-0f97013ac744"
+          },
+          "decision": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/decision/37a07f48-f7db-4802-98ed-0c3843043a83"
+          },
+          "outcome": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#suspended"
+          },
+          "sense": {
+            "type": "uri",
+            "value": "https://example.org/dsh2027/senseCandidateA"
+          },
+          "source": {
+            "type": "uri",
+            "value": "https://www.cdec.it/formazione/percorsi/per-la-storia-della-shoah/i-testi-programmatici-del-razzismo-e-dellantisemitismo-fascista/"
+          },
+          "materialized": {
+            "type": "literal",
+            "value": "false",
+            "datatype": "http://www.w3.org/2001/XMLSchema#boolean"
+          },
+          "authorizedInsertion": {
+            "type": "literal",
+            "value": "false",
+            "datatype": "http://www.w3.org/2001/XMLSchema#boolean"
+          }
+        },
+        {
+          "versionCode": {
+            "type": "literal",
+            "value": "v000003",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "claim": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/claim/6838d4d6-e685-4c78-a22f-0f97013ac744"
+          },
+          "decision": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/decision/37a07f48-f7db-4802-98ed-0c3843043a83"
+          },
+          "outcome": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#suspended"
+          },
+          "sense": {
+            "type": "uri",
+            "value": "https://example.org/dsh2027/senseCandidateA"
+          },
+          "source": {
+            "type": "uri",
+            "value": "https://www.senato.it/istituzione/la-costituzione/principi-fondamentali/articolo-3"
+          },
+          "materialized": {
+            "type": "literal",
+            "value": "false",
+            "datatype": "http://www.w3.org/2001/XMLSchema#boolean"
+          },
+          "authorizedInsertion": {
+            "type": "literal",
+            "value": "false",
+            "datatype": "http://www.w3.org/2001/XMLSchema#boolean"
+          }
+        },
+        {
+          "versionCode": {
+            "type": "literal",
+            "value": "v000003",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "claim": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/claim/b76a2d5e-a130-4702-ba9a-3d5192e0e283"
+          },
+          "decision": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/decision/19ea1e79-16ba-4dfc-979e-d9c1b1dcba3c"
+          },
+          "outcome": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#adopted"
+          },
+          "sense": {
+            "type": "uri",
+            "value": "https://example.org/dsh2027/senseCandidateB"
+          },
+          "source": {
+            "type": "uri",
+            "value": "https://www.cdec.it/formazione/percorsi/per-la-storia-della-shoah/i-testi-programmatici-del-razzismo-e-dellantisemitismo-fascista/"
+          },
+          "materialized": {
+            "type": "literal",
+            "value": "true",
+            "datatype": "http://www.w3.org/2001/XMLSchema#boolean"
+          },
+          "authorizedInsertion": {
+            "type": "literal",
+            "value": "true",
+            "datatype": "http://www.w3.org/2001/XMLSchema#boolean"
+          }
+        },
+        {
+          "versionCode": {
+            "type": "literal",
+            "value": "v000003",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "claim": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/claim/b76a2d5e-a130-4702-ba9a-3d5192e0e283"
+          },
+          "decision": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/decision/19ea1e79-16ba-4dfc-979e-d9c1b1dcba3c"
+          },
+          "outcome": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#adopted"
+          },
+          "sense": {
+            "type": "uri",
+            "value": "https://example.org/dsh2027/senseCandidateB"
+          },
+          "source": {
+            "type": "uri",
+            "value": "https://www.senato.it/istituzione/la-costituzione/principi-fondamentali/articolo-3"
+          },
+          "materialized": {
+            "type": "literal",
+            "value": "true",
+            "datatype": "http://www.w3.org/2001/XMLSchema#boolean"
+          },
+          "authorizedInsertion": {
+            "type": "literal",
+            "value": "true",
+            "datatype": "http://www.w3.org/2001/XMLSchema#boolean"
+          }
+        },
+        {
+          "versionCode": {
+            "type": "literal",
+            "value": "v000003",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "claim": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/claim/b76a2d5e-a130-4702-ba9a-3d5192e0e283"
+          },
+          "decision": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/decision/19ea1e79-16ba-4dfc-979e-d9c1b1dcba3c"
+          },
+          "outcome": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#adopted"
+          },
+          "sense": {
+            "type": "uri",
+            "value": "https://example.org/dsh2027/senseCandidateC"
+          },
+          "source": {
+            "type": "uri",
+            "value": "https://www.cdec.it/formazione/percorsi/per-la-storia-della-shoah/i-testi-programmatici-del-razzismo-e-dellantisemitismo-fascista/"
+          },
+          "materialized": {
+            "type": "literal",
+            "value": "true",
+            "datatype": "http://www.w3.org/2001/XMLSchema#boolean"
+          },
+          "authorizedInsertion": {
+            "type": "literal",
+            "value": "true",
+            "datatype": "http://www.w3.org/2001/XMLSchema#boolean"
+          }
+        },
+        {
+          "versionCode": {
+            "type": "literal",
+            "value": "v000003",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "claim": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/claim/b76a2d5e-a130-4702-ba9a-3d5192e0e283"
+          },
+          "decision": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/decision/19ea1e79-16ba-4dfc-979e-d9c1b1dcba3c"
+          },
+          "outcome": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#adopted"
+          },
+          "sense": {
+            "type": "uri",
+            "value": "https://example.org/dsh2027/senseCandidateC"
+          },
+          "source": {
+            "type": "uri",
+            "value": "https://www.senato.it/istituzione/la-costituzione/principi-fondamentali/articolo-3"
+          },
+          "materialized": {
+            "type": "literal",
+            "value": "true",
+            "datatype": "http://www.w3.org/2001/XMLSchema#boolean"
+          },
+          "authorizedInsertion": {
+            "type": "literal",
+            "value": "true",
+            "datatype": "http://www.w3.org/2001/XMLSchema#boolean"
+          }
+        }
+      ],
+      "observed": [
+        {
+          "versionCode": {
+            "type": "literal",
+            "value": "v000003",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "claim": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/claim/6838d4d6-e685-4c78-a22f-0f97013ac744"
+          },
+          "decision": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/decision/37a07f48-f7db-4802-98ed-0c3843043a83"
+          },
+          "outcome": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#suspended"
+          },
+          "sense": {
+            "type": "uri",
+            "value": "https://example.org/dsh2027/senseCandidateA"
+          },
+          "source": {
+            "type": "uri",
+            "value": "https://www.cdec.it/formazione/percorsi/per-la-storia-della-shoah/i-testi-programmatici-del-razzismo-e-dellantisemitismo-fascista/"
+          },
+          "materialized": {
+            "type": "literal",
+            "value": "false",
+            "datatype": "http://www.w3.org/2001/XMLSchema#boolean"
+          },
+          "authorizedInsertion": {
+            "type": "literal",
+            "value": "false",
+            "datatype": "http://www.w3.org/2001/XMLSchema#boolean"
+          }
+        },
+        {
+          "versionCode": {
+            "type": "literal",
+            "value": "v000003",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "claim": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/claim/6838d4d6-e685-4c78-a22f-0f97013ac744"
+          },
+          "decision": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/decision/37a07f48-f7db-4802-98ed-0c3843043a83"
+          },
+          "outcome": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#suspended"
+          },
+          "sense": {
+            "type": "uri",
+            "value": "https://example.org/dsh2027/senseCandidateA"
+          },
+          "source": {
+            "type": "uri",
+            "value": "https://www.senato.it/istituzione/la-costituzione/principi-fondamentali/articolo-3"
+          },
+          "materialized": {
+            "type": "literal",
+            "value": "false",
+            "datatype": "http://www.w3.org/2001/XMLSchema#boolean"
+          },
+          "authorizedInsertion": {
+            "type": "literal",
+            "value": "false",
+            "datatype": "http://www.w3.org/2001/XMLSchema#boolean"
+          }
+        },
+        {
+          "versionCode": {
+            "type": "literal",
+            "value": "v000003",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "claim": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/claim/b76a2d5e-a130-4702-ba9a-3d5192e0e283"
+          },
+          "decision": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/decision/19ea1e79-16ba-4dfc-979e-d9c1b1dcba3c"
+          },
+          "outcome": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#adopted"
+          },
+          "sense": {
+            "type": "uri",
+            "value": "https://example.org/dsh2027/senseCandidateB"
+          },
+          "source": {
+            "type": "uri",
+            "value": "https://www.cdec.it/formazione/percorsi/per-la-storia-della-shoah/i-testi-programmatici-del-razzismo-e-dellantisemitismo-fascista/"
+          },
+          "materialized": {
+            "type": "literal",
+            "value": "true",
+            "datatype": "http://www.w3.org/2001/XMLSchema#boolean"
+          },
+          "authorizedInsertion": {
+            "type": "literal",
+            "value": "true",
+            "datatype": "http://www.w3.org/2001/XMLSchema#boolean"
+          }
+        },
+        {
+          "versionCode": {
+            "type": "literal",
+            "value": "v000003",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "claim": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/claim/b76a2d5e-a130-4702-ba9a-3d5192e0e283"
+          },
+          "decision": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/decision/19ea1e79-16ba-4dfc-979e-d9c1b1dcba3c"
+          },
+          "outcome": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#adopted"
+          },
+          "sense": {
+            "type": "uri",
+            "value": "https://example.org/dsh2027/senseCandidateB"
+          },
+          "source": {
+            "type": "uri",
+            "value": "https://www.senato.it/istituzione/la-costituzione/principi-fondamentali/articolo-3"
+          },
+          "materialized": {
+            "type": "literal",
+            "value": "true",
+            "datatype": "http://www.w3.org/2001/XMLSchema#boolean"
+          },
+          "authorizedInsertion": {
+            "type": "literal",
+            "value": "true",
+            "datatype": "http://www.w3.org/2001/XMLSchema#boolean"
+          }
+        },
+        {
+          "versionCode": {
+            "type": "literal",
+            "value": "v000003",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "claim": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/claim/b76a2d5e-a130-4702-ba9a-3d5192e0e283"
+          },
+          "decision": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/decision/19ea1e79-16ba-4dfc-979e-d9c1b1dcba3c"
+          },
+          "outcome": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#adopted"
+          },
+          "sense": {
+            "type": "uri",
+            "value": "https://example.org/dsh2027/senseCandidateC"
+          },
+          "source": {
+            "type": "uri",
+            "value": "https://www.cdec.it/formazione/percorsi/per-la-storia-della-shoah/i-testi-programmatici-del-razzismo-e-dellantisemitismo-fascista/"
+          },
+          "materialized": {
+            "type": "literal",
+            "value": "true",
+            "datatype": "http://www.w3.org/2001/XMLSchema#boolean"
+          },
+          "authorizedInsertion": {
+            "type": "literal",
+            "value": "true",
+            "datatype": "http://www.w3.org/2001/XMLSchema#boolean"
+          }
+        },
+        {
+          "versionCode": {
+            "type": "literal",
+            "value": "v000003",
+            "datatype": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          "claim": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/claim/b76a2d5e-a130-4702-ba9a-3d5192e0e283"
+          },
+          "decision": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/id/lexint/decision/19ea1e79-16ba-4dfc-979e-d9c1b1dcba3c"
+          },
+          "outcome": {
+            "type": "uri",
+            "value": "https://lexo.ilc.cnr.it/vocabulary/lexical-interpretation#adopted"
+          },
+          "sense": {
+            "type": "uri",
+            "value": "https://example.org/dsh2027/senseCandidateC"
+          },
+          "source": {
+            "type": "uri",
+            "value": "https://www.senato.it/istituzione/la-costituzione/principi-fondamentali/articolo-3"
+          },
+          "materialized": {
+            "type": "literal",
+            "value": "true",
+            "datatype": "http://www.w3.org/2001/XMLSchema#boolean"
+          },
+          "authorizedInsertion": {
+            "type": "literal",
+            "value": "true",
+            "datatype": "http://www.w3.org/2001/XMLSchema#boolean"
+          }
+        }
+      ],
+      "mutation_checks": {
+        "missing_row": true,
+        "duplicate_row": true,
+        "wrong_version": true,
+        "wrong_materialization": true
+      }
+    }
+  },
+  "runtime_iri_mapping": {
+    "https://lexo.ilc.cnr.it/id/lexint/claim/bff131a2-b26b-4948-8d97-b7dc4b215ccc": "https://lexo.ilc.cnr.it/id/lexint/claim/6838d4d6-e685-4c78-a22f-0f97013ac744",
+    "https://lexo.ilc.cnr.it/id/lexint/claim/0e9fdf2b-ce24-4fe6-9f8f-2ae59f2d0821": "https://lexo.ilc.cnr.it/id/lexint/claim/b76a2d5e-a130-4702-ba9a-3d5192e0e283",
+    "https://lexo.ilc.cnr.it/id/lexint/decision/4a6c6c4e-f0aa-4c38-b860-e9d64714e543": "https://lexo.ilc.cnr.it/id/lexint/decision/ed8557e3-eef9-4400-9a38-9880baa7ace5",
+    "https://lexo.ilc.cnr.it/id/lexint/decision/b011aa01-f608-462d-91cc-3b04db9c773e": "https://lexo.ilc.cnr.it/id/lexint/decision/37a07f48-f7db-4802-98ed-0c3843043a83",
+    "https://lexo.ilc.cnr.it/id/lexint/decision/c0f7c254-88a1-45bb-a907-1341ffa95129": "https://lexo.ilc.cnr.it/id/lexint/decision/19ea1e79-16ba-4dfc-979e-d9c1b1dcba3c"
+  }
+}
