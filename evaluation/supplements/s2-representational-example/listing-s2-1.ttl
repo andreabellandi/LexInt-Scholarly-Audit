@@ -1,0 +1,26 @@
+@prefix ex: <https://example.org/dsh2027/> .
+@prefix src: <https://example.org/dsh2027/source/> .
+@prefix hico: <http://purl.org/emmedi/hico/> .
+@prefix lsc: <http://linkedscience.org/lsc/ns#> .
+@prefix crminf: <http://www.cidoc-crm.org/extensions/crminf/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+src:contini-1959 a lsc:Publication, prov:Entity .
+src:sabatini-1962 a lsc:Publication, prov:Entity .
+ex:reviewHaraz a hico:InterpretationAct ;
+  prov:used src:contini-1959, src:sabatini-1962 ;
+  prov:wasAssociatedWith ex:reviewerA .
+ex:reviewerA a prov:Agent .
+ex:claimHaraz a lsc:Hypothesis, crminf:I4_Proposition_Set,
+    prov:Entity ;
+  dcterms:description "Proposed Old French haraz etymology"@en ;
+  dcterms:subject ex:razza ;
+  prov:wasGeneratedBy ex:reviewHaraz ;
+  prov:wasDerivedFrom src:contini-1959, src:sabatini-1962 .
+ex:researchSabatini a lsc:Research ;
+  lsc:reportedIn src:sabatini-1962 ;
+  lsc:confirms ex:claimHaraz .
+ex:beliefHaraz a crminf:I2_Belief ;
+  crminf:J4_that ex:claimHaraz ;
+  crminf:J5_holds_to_be ex:plausible .
+ex:plausible a crminf:I6_Belief_Value .

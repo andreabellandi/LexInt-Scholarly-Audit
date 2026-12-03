@@ -37,3 +37,9 @@ The extended run repeats all twelve original tests and adds T13 (longitudinal se
 ## Supplement S4: live evaluation on an existing lexical resource (3 December 2026)
 
 [LiLa T14-LILA: report, source attribution and complete archive](./supplements/s4-lila-live-20261203/README.md). A simulated revision of the published RDF description of Latin *rōdō* exercised nine cases and 53 assertions in a dedicated GraphDB/LexO-server stack. The original runs and counts remain unchanged.
+
+## Manuscript technical notes and supplementary listing
+
+The full technical appendix is preserved in [English](./manuscript-technical-notes-en.md) and [Italian](./manuscript-technical-notes-it.md), including implementation details, requirements-to-test mapping, archived runs, checksums and detailed results. These notes describe existing evidence, not a new experimental run.
+
+[Supplement S2 — representational example](./supplements/s2-representational-example/README.md) contains Listing S2.1 as Turtle. See also the [S1 demonstrator](https://andreabellandi.github.io/LexInt-Scholarly-Audit/), [S3 offline checks](./supplements/s3-offline-t13-20261202/) and [S4 LiLa experiment](./supplements/s4-lila-live-20261203/). The [3 December replication](./runs/dsh2027-20261203T110225Z-28940/) is separate from the 2 December run. All original archives remain unchanged.
